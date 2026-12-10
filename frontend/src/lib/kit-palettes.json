@@ -1,0 +1,566 @@
+{
+  "arsenal-away-2627": {
+    "main": "#2e4675",
+    "second": "#8b8b6d"
+  },
+  "arsenal-home-2627": {
+    "main": "#d5072b",
+    "second": "#ece8ec"
+  },
+  "arsenal-third-2627": {
+    "main": "#f6e8b9",
+    "second": "#b3ac96"
+  },
+  "atalanta-away-2627": {
+    "main": "#d2d2d3",
+    "second": "#e47070"
+  },
+  "atalanta-home-2627": {
+    "main": "#054fb2",
+    "second": "#0e1b30"
+  },
+  "atalanta-third-2627": {
+    "main": "#e8dbb9",
+    "second": "#e13429"
+  },
+  "athletic-away-2627": {
+    "main": "#151319",
+    "second": "#4c4a4e"
+  },
+  "athletic-home-2627": {
+    "main": "#d0102b",
+    "second": "#d4cdd4"
+  },
+  "athletic-third-2627": {
+    "main": "#07acd5",
+    "second": "#0e0c11"
+  },
+  "atletico-away-2627": {
+    "main": "#17181a",
+    "second": null
+  },
+  "atletico-home-2627": {
+    "main": "#b20311",
+    "second": "#cd6771"
+  },
+  "atletico-third-2627": {
+    "main": "#a9b6b1",
+    "second": null
+  },
+  "barcelona-away-2627": {
+    "main": "#302c2d",
+    "second": null
+  },
+  "barcelona-home-2627": {
+    "main": "#70132d",
+    "second": "#2f488d"
+  },
+  "barcelona-third-2627": {
+    "main": "#09c7c9",
+    "second": "#8fd3cc"
+  },
+  "betis-away-2627": {
+    "main": "#09502c",
+    "second": null
+  },
+  "betis-home-2627": {
+    "main": "#058b4f",
+    "second": "#cdd0d3"
+  },
+  "betis-third-2627": {
+    "main": "#2a282e",
+    "second": "#0b4e90"
+  },
+  "bournemouth-away-2627": {
+    "main": "#928dcb",
+    "second": "#ee4b78"
+  },
+  "bournemouth-home-2627": {
+    "main": "#191b1c",
+    "second": "#d42927"
+  },
+  "bournemouth-third-2627": {
+    "main": "#f0ede5",
+    "second": "#f7507a"
+  },
+  "brentford-away-2627": {
+    "main": "#151729",
+    "second": "#d0cdcb"
+  },
+  "brentford-home-2627": {
+    "main": "#0b0d0e",
+    "second": "#cc0428"
+  },
+  "brentford-third-2627": {
+    "main": "#ecc332",
+    "second": "#564929"
+  },
+  "brighton-away-2627": {
+    "main": "#d4d8e4",
+    "second": null
+  },
+  "brighton-home-2627": {
+    "main": "#063689",
+    "second": "#5375ac"
+  },
+  "brighton-third-2627": {
+    "main": "#022c35",
+    "second": null
+  },
+  "burnley-home-2627": {
+    "main": "#6c0a37",
+    "second": null
+  },
+  "cagliari-away-2627": {
+    "main": "#e6ebf0",
+    "second": null
+  },
+  "cagliari-home-2627": {
+    "main": "#892b2b",
+    "second": "#161a2f"
+  },
+  "cagliari-third-2627": {
+    "main": "#86786e",
+    "second": "#34302c"
+  },
+  "celta-away-2627": {
+    "main": "#262e52",
+    "second": "#eee9e8"
+  },
+  "celta-home-2627": {
+    "main": "#91cced",
+    "second": "#538daf"
+  },
+  "celta-third-2627": {
+    "main": "#eb1429",
+    "second": "#f26b71"
+  },
+  "chelsea-away-2627": {
+    "main": "#131517",
+    "second": null
+  },
+  "chelsea-home-2627": {
+    "main": "#124ba8",
+    "second": "#021853"
+  },
+  "chelsea-third-2627": {
+    "main": "#ebe6ec",
+    "second": "#110f14"
+  },
+  "como-away-2627": {
+    "main": "#707689",
+    "second": "#ccccd2"
+  },
+  "como-home-2627": {
+    "main": "#0e5490",
+    "second": null
+  },
+  "cremonese-away-2627": {
+    "main": "#d5d6d4",
+    "second": null
+  },
+  "cremonese-home-2627": {
+    "main": "#979494",
+    "second": "#cd2d38"
+  },
+  "cremonese-third-2627": {
+    "main": "#303748",
+    "second": null
+  },
+  "crystal-palace-away-2627": {
+    "main": "#302931",
+    "second": "#e6332d"
+  },
+  "crystal-palace-home-2627": {
+    "main": "#d2d4ec",
+    "second": "#2f90ce"
+  },
+  "crystal-palace-third-2627": {
+    "main": "#0d90f3",
+    "second": "#e9394e"
+  },
+  "espanyol-away-2627": {
+    "main": "#f80f15",
+    "second": "#09080d"
+  },
+  "espanyol-home-2627": {
+    "main": "#0668b7",
+    "second": "#e9e8ee"
+  },
+  "espanyol-third-2627": {
+    "main": "#eef26f",
+    "second": "#110f14"
+  },
+  "everton-away-2627": {
+    "main": "#cec9ca",
+    "second": "#6a7492"
+  },
+  "everton-home-2627": {
+    "main": "#073389",
+    "second": null
+  },
+  "everton-third-2627": {
+    "main": "#447369",
+    "second": null
+  },
+  "fiorentina-away-2627": {
+    "main": "#fafafc",
+    "second": "#c4bace"
+  },
+  "fiorentina-home-2627": {
+    "main": "#351a6d",
+    "second": "#7648cc"
+  },
+  "fiorentina-third-2627": {
+    "main": "#2e4aaa",
+    "second": null
+  },
+  "fulham-away-2627": {
+    "main": "#131319",
+    "second": "#d31119"
+  },
+  "fulham-home-2627": {
+    "main": "#e3e5f9",
+    "second": "#898a93"
+  },
+  "fulham-third-2627": {
+    "main": "#6fa7d8",
+    "second": "#caafd5"
+  },
+  "genoa-away-2627": {
+    "main": "#e5dcd0",
+    "second": null
+  },
+  "genoa-home-2627": {
+    "main": "#102731",
+    "second": "#a80110"
+  },
+  "genoa-third-2627": {
+    "main": "#10262f",
+    "second": "#67141b"
+  },
+  "getafe-away-2627": {
+    "main": "#712a35",
+    "second": null
+  },
+  "getafe-home-2627": {
+    "main": "#134598",
+    "second": "#6f88b4"
+  },
+  "getafe-third-2627": {
+    "main": "#b4cfe8",
+    "second": "#74a9a9"
+  },
+  "girona-away-2627": {
+    "main": "#0e0e0f",
+    "second": "#4f4f50"
+  },
+  "girona-home-2627": {
+    "main": "#f83232",
+    "second": "#edf2f6"
+  },
+  "girona-third-2627": {
+    "main": "#aed3c6",
+    "second": "#d26d59"
+  },
+  "inter-away-2627": {
+    "main": "#e5e6ea",
+    "second": "#abaeb6"
+  },
+  "inter-home-2627": {
+    "main": "#121311",
+    "second": "#264cb2"
+  },
+  "inter-third-2627": {
+    "main": "#6f6e73",
+    "second": "#323031"
+  },
+  "juventus-away-2627": {
+    "main": "#fedae8",
+    "second": null
+  },
+  "juventus-home-2627": {
+    "main": "#2c2a30",
+    "second": "#aeabb2"
+  },
+  "juventus-third-2627": {
+    "main": "#333134",
+    "second": "#6b6a6d"
+  },
+  "lazio-away-2627": {
+    "main": "#cdd4d9",
+    "second": null
+  },
+  "lazio-home-2627": {
+    "main": "#6dbaf2",
+    "second": null
+  },
+  "lecce-away-2627": {
+    "main": "#f0f3fa",
+    "second": "#aaaeb6"
+  },
+  "lecce-home-2627": {
+    "main": "#f0d430",
+    "second": "#ab1325"
+  },
+  "lecce-third-2627": {
+    "main": "#12213b",
+    "second": null
+  },
+  "levante-away-2627": {
+    "main": "#302d32",
+    "second": "#d4d0cd"
+  },
+  "levante-home-2627": {
+    "main": "#2a314d",
+    "second": "#af152a"
+  },
+  "liverpool-away-2627": {
+    "main": "#e8e7f3",
+    "second": "#b5b0b3"
+  },
+  "liverpool-home-2627": {
+    "main": "#b33847",
+    "second": "#700a18"
+  },
+  "liverpool-third-2627": {
+    "main": "#342e33",
+    "second": "#716b71"
+  },
+  "mallorca-home-2627": {
+    "main": "#2e2c30",
+    "second": "#cc1630"
+  },
+  "mallorca-third-2627": {
+    "main": "#8ecbee",
+    "second": null
+  },
+  "man-city-away-2627": {
+    "main": "#111311",
+    "second": "#514b4a"
+  },
+  "man-city-home-2627": {
+    "main": "#aed0f2",
+    "second": "#26191b"
+  },
+  "man-city-third-2627": {
+    "main": "#f1f1f2",
+    "second": "#b0b1b3"
+  },
+  "man-utd-away-2627": {
+    "main": "#0b53b0",
+    "second": "#302c35"
+  },
+  "man-utd-home-2627": {
+    "main": "#cb0b31",
+    "second": null
+  },
+  "man-utd-third-2627": {
+    "main": "#eeebe3",
+    "second": null
+  },
+  "milan-away-2627": {
+    "main": "#f0eeef",
+    "second": "#adafb4"
+  },
+  "milan-home-2627": {
+    "main": "#161314",
+    "second": "#d10b26"
+  },
+  "milan-third-2627": {
+    "main": "#2e2b2f",
+    "second": "#a9adb7"
+  },
+  "napoli-away-2627": {
+    "main": "#e9e9ef",
+    "second": "#8bcae7"
+  },
+  "napoli-home-2627": {
+    "main": "#447caa",
+    "second": null
+  },
+  "napoli-third-2627": {
+    "main": "#c51b1b",
+    "second": null
+  },
+  "newcastle-away-2627": {
+    "main": "#314b6f",
+    "second": null
+  },
+  "newcastle-home-2627": {
+    "main": "#a9aab4",
+    "second": "#494b54"
+  },
+  "newcastle-third-2627": {
+    "main": "#0f0f11",
+    "second": "#cab0ca"
+  },
+  "nottingham-forest-away-2627": {
+    "main": "#172d29",
+    "second": null
+  },
+  "nottingham-forest-home-2627": {
+    "main": "#911326",
+    "second": "#d6cccf"
+  },
+  "nottingham-forest-third-2627": {
+    "main": "#92d4fa",
+    "second": null
+  },
+  "osasuna-away-2627": {
+    "main": "#d5d3cf",
+    "second": "#79b2c7"
+  },
+  "osasuna-home-2627": {
+    "main": "#b11125",
+    "second": "#58040e"
+  },
+  "osasuna-third-2627": {
+    "main": "#2d2b31",
+    "second": "#8e8d91"
+  },
+  "parma-third-2627": {
+    "main": "#1d1b1b",
+    "second": null
+  },
+  "pisa-away-2627": {
+    "main": "#eb5934",
+    "second": "#094d98"
+  },
+  "pisa-home-2627": {
+    "main": "#024895",
+    "second": "#312f36"
+  },
+  "pisa-third-2627": {
+    "main": "#cac9d1",
+    "second": "#8f8c93"
+  },
+  "real-madrid-away-2627": {
+    "main": "#093c44",
+    "second": "#507174"
+  },
+  "real-madrid-home-2627": {
+    "main": "#e9e7ef",
+    "second": "#95acb4"
+  },
+  "real-madrid-third-2627": {
+    "main": "#d45173",
+    "second": null
+  },
+  "real-sociedad-away-2627": {
+    "main": "#2a2a30",
+    "second": "#6f6f73"
+  },
+  "real-sociedad-home-2627": {
+    "main": "#d0cdd3",
+    "second": "#14306b"
+  },
+  "roma-away-2627": {
+    "main": "#e4d9cf",
+    "second": "#fdc747"
+  },
+  "roma-home-2627": {
+    "main": "#d82d45",
+    "second": null
+  },
+  "roma-third-2627": {
+    "main": "#544c53",
+    "second": "#181317"
+  },
+  "sassuolo-away-2627": {
+    "main": "#e6e6e7",
+    "second": null
+  },
+  "sassuolo-home-2627": {
+    "main": "#2f2e30",
+    "second": "#138f69"
+  },
+  "sevilla-away-2627": {
+    "main": "#b10203",
+    "second": "#4d3330"
+  },
+  "sevilla-home-2627": {
+    "main": "#d1d1d8",
+    "second": "#56352c"
+  },
+  "torino-away-2627": {
+    "main": "#d5ced5",
+    "second": "#340d16"
+  },
+  "torino-home-2627": {
+    "main": "#32030b",
+    "second": "#911735"
+  },
+  "torino-third-2627": {
+    "main": "#1b2734",
+    "second": null
+  },
+  "tottenham-away-2627": {
+    "main": "#32334a",
+    "second": "#6e538d"
+  },
+  "tottenham-home-2627": {
+    "main": "#d4d1d7",
+    "second": "#928a88"
+  },
+  "tottenham-third-2627": {
+    "main": "#584b8f",
+    "second": "#e8e7ea"
+  },
+  "valencia-away-2627": {
+    "main": "#194472",
+    "second": "#fc8c39"
+  },
+  "valencia-home-2627": {
+    "main": "#d8d8d8",
+    "second": "#4c4c4c"
+  },
+  "valencia-third-2627": {
+    "main": "#ef87af",
+    "second": "#ad2834"
+  },
+  "verona-away-2627": {
+    "main": "#fed301",
+    "second": null
+  },
+  "verona-home-2627": {
+    "main": "#163367",
+    "second": null
+  },
+  "verona-third-2627": {
+    "main": "#d0ced7",
+    "second": null
+  },
+  "villarreal-away-2627": {
+    "main": "#d0ced3",
+    "second": "#034e98"
+  },
+  "villarreal-home-2627": {
+    "main": "#f8e62d",
+    "second": null
+  },
+  "villarreal-third-2627": {
+    "main": "#15afae",
+    "second": null
+  },
+  "west-ham-away-2627": {
+    "main": "#d0cbcf",
+    "second": "#683b45"
+  },
+  "west-ham-home-2627": {
+    "main": "#531524",
+    "second": null
+  },
+  "wolves-away-2627": {
+    "main": "#e4e5e8",
+    "second": null
+  },
+  "wolves-home-2627": {
+    "main": "#f1771a",
+    "second": null
+  },
+  "wolves-third-2627": {
+    "main": "#302f35",
+    "second": null
+  }
+}

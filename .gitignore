@@ -1,0 +1,61 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+coverage/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# local user store (DB 연결 전 임시 저장소)
+/data/
+
+# 클럽 엠블럼은 각 클럽의 상표: 로컬 개인 실행용으로만 쓰고 저장소에 올리지 않는다
+# (다시 받기: cd backend && npx tsx scripts/fetch-club-crests.ts)
+frontend/public/crests/
+frontend/public/kits/
+backend/assets/kits/*
+!backend/assets/kits/urls.csv
+backend/prisma/data/kits.json
+backend/prisma/data/retro.json
+
+# Prisma 클라이언트는 `npx prisma generate` 로 만든다
+backend/src/generated/
+# 로그
+*.log
+
+# 예시 환경 변수 파일은 올린다 (실제 값 없음)
+!.env.example

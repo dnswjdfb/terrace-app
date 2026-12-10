@@ -1,0 +1,506 @@
+{
+  "league:premier-league": {
+    "url": "/leagues/premier-league.jpg",
+    "alt": "프리미어리그 배너 사진",
+    "credit": "Diliff, Tower Bridge London Dusk Feb 2006.jpg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Dusk_Feb_2006.jpg",
+    "file": "File:Tower Bridge London Dusk Feb 2006.jpg"
+  },
+  "league:serie-a": {
+    "url": "/leagues/serie-a.jpg",
+    "alt": "세리에 A 배너 사진",
+    "credit": "Diliff, Colosseum in Rome-April 2007-1- copie 2B.jpg",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg",
+    "file": "File:Colosseum in Rome-April 2007-1- copie 2B.jpg"
+  },
+  "club:arsenal": {
+    "url": "/clubs/arsenal.jpg",
+    "alt": "아스널 배너 사진: 홈 구장 에미레이츠 스타디움",
+    "credit": "Arne Müseler, London Emirates Stadium arsenal.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+    "file": "File:London Emirates Stadium arsenal.jpg"
+  },
+  "club:aston-villa": {
+    "url": "/clubs/aston-villa.jpg",
+    "alt": "애스턴 빌라 배너 사진: 홈 구장 빌라 파크",
+    "credit": "Arne Müseler, Birmingham aston villa park stadium.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+    "file": "File:Birmingham aston villa park stadium.jpg"
+  },
+  "club:bournemouth": {
+    "url": "/clubs/bournemouth.jpg",
+    "alt": "본머스 배너 사진: 홈 구장 바이탈리티 스타디움",
+    "credit": "Matthew Jackson, Deancourt 14092013 vblackpool.jpg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deancourt_14092013_vblackpool.jpg",
+    "file": "File:Deancourt 14092013 vblackpool.jpg"
+  },
+  "club:brentford": {
+    "url": "/clubs/brentford.jpg",
+    "alt": "브렌트퍼드 배너 사진: 홈 구장 지테크 커뮤니티 스타디움",
+    "credit": "AndyScott, Brentford Community Stadium 2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brentford_Community_Stadium_2020.jpg",
+    "file": "File:Brentford Community Stadium 2020.jpg"
+  },
+  "club:brighton": {
+    "url": "/clubs/brighton.jpg",
+    "alt": "브라이턴 배너 사진: 홈 구장 아멕스 스타디움",
+    "credit": "Barbara van Cleve, Amex Community Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amex_Community_Stadium.jpg",
+    "file": "File:Amex Community Stadium.jpg"
+  },
+  "club:chelsea": {
+    "url": "/clubs/chelsea.jpg",
+    "alt": "첼시 배너 사진: 홈 구장 스탬퍼드 브리지",
+    "credit": "Arne Müseler, London Stamford Bridge.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg",
+    "file": "File:London Stamford Bridge.jpg"
+  },
+  "club:man-city": {
+    "url": "/clubs/man-city.jpg",
+    "alt": "맨체스터 시티 배너 사진: 홈 구장 에티하드 스타디움",
+    "credit": "Arne Müseler, cropped by Blackcat, City of Manchester Stadium 2023 cropped.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:City_of_Manchester_Stadium_2023_cropped.jpg",
+    "file": "File:City of Manchester Stadium 2023 cropped.jpg"
+  },
+  "club:newcastle": {
+    "url": "/clubs/newcastle.jpg",
+    "alt": "뉴캐슬 유나이티드 배너 사진: 홈 구장 세인트 제임스 파크",
+    "credit": "Arne Müseler, Newcastle st-james-park stadium.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+    "file": "File:Newcastle st-james-park stadium.jpg"
+  },
+  "club:nottingham-forest": {
+    "url": "/clubs/nottingham-forest.jpg",
+    "alt": "노팅엄 포레스트 배너 사진: 홈 구장 시티 그라운드",
+    "credit": "Stadisimo, CityGroundFromAboveTrentBridgeCricketGround.jpg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CityGroundFromAboveTrentBridgeCricketGround.jpg",
+    "file": "File:CityGroundFromAboveTrentBridgeCricketGround.jpg"
+  },
+  "club:sunderland": {
+    "url": "/clubs/sunderland.jpg",
+    "alt": "선덜랜드 배너 사진: 홈 구장 스타디움 오브 라이트",
+    "credit": "Arne Müseler, Sunderland stadium of light.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunderland_stadium_of_light.jpg",
+    "file": "File:Sunderland stadium of light.jpg"
+  },
+  "club:west-ham": {
+    "url": "/clubs/west-ham.jpg",
+    "alt": "웨스트햄 유나이티드 배너 사진: 홈 구장 런던 스타디움",
+    "credit": "Arne Müseler, London Olympic Stadium West Ham.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_West_Ham.jpg",
+    "file": "File:London Olympic Stadium West Ham.jpg"
+  },
+  "club:wolves": {
+    "url": "/clubs/wolves.jpg",
+    "alt": "울버햄튼 배너 사진: 홈 구장 몰리뉴 스타디움",
+    "credit": "Bex Walton, MolineuxStadium2022.jpg",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MolineuxStadium2022.jpg",
+    "file": "File:MolineuxStadium2022.jpg"
+  },
+  "club:atalanta": {
+    "url": "/clubs/atalanta.jpg",
+    "alt": "아탈란타 배너 사진: 홈 구장 게비스 스타디움",
+    "credit": "Vincenzo.togni, The outside of the Gewiss Stadium in 2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_outside_of_the_Gewiss_Stadium_in_2020.jpg",
+    "file": "File:The outside of the Gewiss Stadium in 2020.jpg"
+  },
+  "club:bologna": {
+    "url": "/clubs/bologna.jpg",
+    "alt": "볼로냐 배너 사진: 홈 구장 스타디오 레나토 달라라",
+    "credit": "Beric Dondarrion, Stadio Dall'Ara 01-02-2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Dall%27Ara_01-02-2020.jpg",
+    "file": "File:Stadio Dall'Ara 01-02-2020.jpg"
+  },
+  "club:cagliari": {
+    "url": "/clubs/cagliari.jpg",
+    "alt": "칼리아리 배너 사진: 홈 구장 우니폴 도무스",
+    "credit": "Sandrino 14, Unipol Domus from Distinti 2026.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Unipol_Domus_from_Distinti_2026.jpg",
+    "file": "File:Unipol Domus from Distinti 2026.jpg"
+  },
+  "club:como": {
+    "url": "/clubs/como.jpg",
+    "alt": "코모 배너 사진: 홈 구장 스타디오 주세페 시니갈리아",
+    "credit": "Vale93b, Stadio Sinigaglia Como 16-07-2025.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Sinigaglia_Como_16-07-2025.jpg",
+    "file": "File:Stadio Sinigaglia Como 16-07-2025.jpg"
+  },
+  "club:cremonese": {
+    "url": "/clubs/cremonese.jpg",
+    "alt": "크레모네세 배너 사진: 홈 구장 스타디오 조반니 지니",
+    "credit": "Vale93b, Panorama Stadio Zini Cremona 9 feb 2025 01.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_Stadio_Zini_Cremona_9_feb_2025_01.jpg",
+    "file": "File:Panorama Stadio Zini Cremona 9 feb 2025 01.jpg"
+  },
+  "club:genoa": {
+    "url": "/clubs/genoa.jpg",
+    "alt": "제노아 배너 사진: 홈 구장 스타디오 루이지 페라리스",
+    "credit": "Gabriel Rinaldi, Stadio Luigi Ferraris di Genova con il quartiere Marassi (cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Luigi_Ferraris_di_Genova_con_il_quartiere_Marassi_(cropped).jpg",
+    "file": "File:Stadio Luigi Ferraris di Genova con il quartiere Marassi (cropped).jpg"
+  },
+  "club:verona": {
+    "url": "/clubs/verona.jpg",
+    "alt": "엘라스 베로나 배너 사진: 홈 구장 스타디오 벤테고디",
+    "credit": "Arne Müseler, Italy - Verona - Stadio Marcantonio Bentegodi.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg",
+    "file": "File:Italy - Verona - Stadio Marcantonio Bentegodi.jpg"
+  },
+  "club:inter": {
+    "url": "/clubs/inter.jpg",
+    "alt": "인테르 배너 사진: 홈 구장 산 시로",
+    "credit": "POAN68, Milano - stadio Giuseppe Meazza - 202209050049.jpeg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milano_-_stadio_Giuseppe_Meazza_-_202209050049.jpeg",
+    "file": "File:Milano - stadio Giuseppe Meazza - 202209050049.jpeg"
+  },
+  "club:juventus": {
+    "url": "/clubs/juventus.jpg",
+    "alt": "유벤투스 배너 사진: 홈 구장 알리안츠 스타디움",
+    "credit": "Sebleouf, 2021–22 UEFA Women's Champions League Final in Turin, Italy 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021%E2%80%9322_UEFA_Women%27s_Champions_League_Final_in_Turin,_Italy_1.jpg",
+    "file": "File:2021–22 UEFA Women's Champions League Final in Turin, Italy 1.jpg"
+  },
+  "club:lazio": {
+    "url": "/clubs/lazio.jpg",
+    "alt": "라치오 배너 사진: 홈 구장 스타디오 올림피코",
+    "credit": "Messapi, cropped by Blackcat, Stadio Olimpico 2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg",
+    "file": "File:Stadio Olimpico 2024.jpg"
+  },
+  "club:barcelona": {
+    "url": "/clubs/barcelona.jpg",
+    "alt": "바르셀로나 배너 사진: 홈 구장 캄 노우",
+    "credit": "Luis Miguel Bugallo Sánchez (Lmbuga), 2014. Camp Nou. Més que un club. Barcelona B40.jpg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
+    "file": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg"
+  },
+  "club:elche": {
+    "url": "/clubs/elche.jpg",
+    "alt": "엘체 배너 사진: 홈 구장 마누엘 마르티네스 발레로",
+    "credit": "Magicloren, Panorámica del estadio Martínez Valero.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg",
+    "file": "File:Panorámica del estadio Martínez Valero.jpg"
+  },
+  "club:girona": {
+    "url": "/clubs/girona.jpg",
+    "alt": "지로나 배너 사진: 홈 구장 몬틸리비",
+    "credit": "Jmsolerb, Montilivi280611.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montilivi280611.jpg",
+    "file": "File:Montilivi280611.jpg"
+  },
+  "club:mallorca": {
+    "url": "/clubs/mallorca.jpg",
+    "alt": "마요르카 배너 사진: 홈 구장 손 모이스",
+    "credit": "Arne Müseler, Spain mallorca palma stadium Estadi de Son Moix.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg",
+    "file": "File:Spain mallorca palma stadium Estadi de Son Moix.jpg"
+  },
+  "club:osasuna": {
+    "url": "/clubs/osasuna.jpg",
+    "alt": "오사수나 배너 사진: 홈 구장 엘 사다르",
+    "credit": "Visma17, Estadio El Sadar.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg",
+    "file": "File:Estadio El Sadar.jpg"
+  },
+  "league:laliga": {
+    "url": "/leagues/laliga.jpg",
+    "alt": "라리가 배너 사진",
+    "credit": "AudaCity3371, Madrid Gran Via Metropolis Building - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Madrid_Gran_Via_Metropolis_Building_-_panoramio.jpg",
+    "file": "File:Madrid Gran Via Metropolis Building - panoramio.jpg"
+  },
+  "club:burnley": {
+    "url": "/clubs/burnley.jpg",
+    "alt": "번리 배너 사진: 홈 구장 터프 무어",
+    "credit": "Trappedinburnley, Turf Moor - Harry Potts Way (east).jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turf_Moor_-_Harry_Potts_Way_(east).jpg",
+    "file": "File:Turf Moor - Harry Potts Way (east).jpg"
+  },
+  "club:crystal-palace": {
+    "url": "/clubs/crystal-palace.jpg",
+    "alt": "크리스탈 팰리스 배너 사진: 홈 구장 셀허스트 파크",
+    "credit": "Arne Müseler from Salzburg, AT, 2023 09 09 arne mueseler 17 18 07 00743-Verbessert-RR (53283239217).jpg",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_17_18_07_00743-Verbessert-RR_(53283239217).jpg",
+    "file": "File:2023 09 09 arne mueseler 17 18 07 00743-Verbessert-RR (53283239217).jpg"
+  },
+  "club:everton": {
+    "url": "/clubs/everton.jpg",
+    "alt": "에버턴 배너 사진: 홈 구장 힐 디킨슨 스타디움",
+    "credit": "Dgp4004, Hill Dickinson Stadium (east face).jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_(east_face).jpg",
+    "file": "File:Hill Dickinson Stadium (east face).jpg"
+  },
+  "club:fulham": {
+    "url": "/clubs/fulham.jpg",
+    "alt": "풀럼 배너 사진: 홈 구장 크레이븐 코티지",
+    "credit": "Quintin Soloviev, Craven Cottage (Fulham).jpg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_(Fulham).jpg",
+    "file": "File:Craven Cottage (Fulham).jpg"
+  },
+  "club:leeds": {
+    "url": "/clubs/leeds.jpg",
+    "alt": "리즈 유나이티드 배너 사진: 홈 구장 엘런드 로드",
+    "credit": "chillilogic.com, Leeds United - 31559864360.jpg",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leeds_United_-_31559864360.jpg",
+    "file": "File:Leeds United - 31559864360.jpg"
+  },
+  "club:liverpool": {
+    "url": "/clubs/liverpool.jpg",
+    "alt": "리버풀 배너 사진: 홈 구장 안필드",
+    "credit": "Arne Müseler, Liverpool anfield road stadium.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Liverpool_anfield_road_stadium.jpg",
+    "file": "File:Liverpool anfield road stadium.jpg"
+  },
+  "club:tottenham": {
+    "url": "/clubs/tottenham.jpg",
+    "alt": "토트넘 홋스퍼 배너 사진: 홈 구장 토트넘 홋스퍼 스타디움",
+    "credit": "Arne Müseler, London Tottenham Hotspur Stadium.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Tottenham_Hotspur_Stadium.jpg",
+    "file": "File:London Tottenham Hotspur Stadium.jpg"
+  },
+  "club:fiorentina": {
+    "url": "/clubs/fiorentina.jpg",
+    "alt": "피오렌티나 배너 사진: 홈 구장 스타디오 아르테미오 프랑키",
+    "credit": "Sailko, Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg",
+    "file": "File:Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg"
+  },
+  "club:lecce": {
+    "url": "/clubs/lecce.jpg",
+    "alt": "레체 배너 사진: 홈 구장 스타디오 비아 델 마레",
+    "credit": "Vincenzo.togni, The Via Del Mare stadium in Lecce during a Serie A match between Lecce and SPAL Ferrara in February 2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Via_Del_Mare_stadium_in_Lecce_during_a_Serie_A_match_between_Lecce_and_SPAL_Ferrara_in_February_2020.jpg",
+    "file": "File:The Via Del Mare stadium in Lecce during a Serie A match between Lecce and SPAL Ferrara in February 2020.jpg"
+  },
+  "club:milan": {
+    "url": "/clubs/milan.jpg",
+    "alt": "AC 밀란 배너 사진: 홈 구장 산 시로",
+    "credit": "Prelvini, Stadio Meazza 2021 3.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg",
+    "file": "File:Stadio Meazza 2021 3.jpg"
+  },
+  "club:napoli": {
+    "url": "/clubs/napoli.jpg",
+    "alt": "나폴리 배너 사진: 홈 구장 스타디오 디에고 아르만도 마라도나",
+    "credit": "Gaetano Capaldo, Stadio Maradona Serie A.jpg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
+    "file": "File:Stadio Maradona Serie A.jpg"
+  },
+  "club:parma": {
+    "url": "/clubs/parma.jpg",
+    "alt": "파르마 배너 사진: 홈 구장 스타디오 엔니오 타르디니",
+    "credit": "Brodolò1, Stadio Ennio Tardini 2026.jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Ennio_Tardini_2026.jpg",
+    "file": "File:Stadio Ennio Tardini 2026.jpg"
+  },
+  "club:pisa": {
+    "url": "/clubs/pisa.jpg",
+    "alt": "피사 배너 사진: 홈 구장 아레나 가리발디",
+    "credit": "Alessandro Antonelli, Stadio Anconetani di Pisa dal terrazzo di un appartamento 02.jpg",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Anconetani_di_Pisa_dal_terrazzo_di_un_appartamento_02.jpg",
+    "file": "File:Stadio Anconetani di Pisa dal terrazzo di un appartamento 02.jpg"
+  },
+  "club:roma": {
+    "url": "/clubs/roma.jpg",
+    "alt": "AS 로마 배너 사진: 홈 구장 스타디오 올림피코",
+    "credit": "Vincenzo.togni, AS Roma‘s Curva Sud in 2020.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AS_Roma%E2%80%98s_Curva_Sud_in_2020.jpg",
+    "file": "File:AS Roma‘s Curva Sud in 2020.jpg"
+  },
+  "club:sassuolo": {
+    "url": "/clubs/sassuolo.jpg",
+    "alt": "사수올로 배너 사진: 홈 구장 마페이 스타디움",
+    "credit": "Vincenzo.togni, Das Mapei Stadium von Reggio nell`Emilia (2026).jpg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Das_Mapei_Stadium_von_Reggio_nell%60Emilia_(2026).jpg",
+    "file": "File:Das Mapei Stadium von Reggio nell`Emilia (2026).jpg"
+  },
+  "club:torino": {
+    "url": "/clubs/torino.jpg",
+    "alt": "토리노 배너 사진: 홈 구장 스타디오 올림피코 그란데 토리노",
+    "credit": "Original photo by Asgaw, cropped by Blackcat, Stadio Olimpico Torino 2017 cropped.jpg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_Torino_2017_cropped.jpg",
+    "file": "File:Stadio Olimpico Torino 2017 cropped.jpg"
+  },
+  "club:udinese": {
+    "url": "/clubs/udinese.jpg",
+    "alt": "우디네세 배너 사진: 홈 구장 스타디오 프리울리",
+    "credit": "Matteo.favi, DaciArena.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DaciArena.jpg",
+    "file": "File:DaciArena.jpg"
+  },
+  "club:alaves": {
+    "url": "/clubs/alaves.jpg",
+    "alt": "알라베스 배너 사진: 홈 구장 멘디소로차",
+    "credit": "MarcosMarinM, Mendizorrotza diciembre 2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendizorrotza_diciembre_2021.jpg",
+    "file": "File:Mendizorrotza diciembre 2021.jpg"
+  },
+  "club:athletic": {
+    "url": "/clubs/athletic.jpg",
+    "alt": "아틀레틱 빌바오 배너 사진: 홈 구장 산 마메스",
+    "credit": "Marco Almbauer, Panorama im San Mamés Stadion.jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_im_San_Mam%C3%A9s_Stadion.jpg",
+    "file": "File:Panorama im San Mamés Stadion.jpg"
+  },
+  "club:atletico": {
+    "url": "/clubs/atletico.jpg",
+    "alt": "아틀레티코 마드리드 배너 사진: 홈 구장 메트로폴리타노",
+    "credit": "Elwin594, Atleti vs Villarreal - September 2025.jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atleti_vs_Villarreal_-_September_2025.jpg",
+    "file": "File:Atleti vs Villarreal - September 2025.jpg"
+  },
+  "club:celta": {
+    "url": "/clubs/celta.jpg",
+    "alt": "셀타 비고 배너 사진: 홈 구장 발라이도스",
+    "credit": "BandidoBanderas, Balaidos hoy.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Balaidos_hoy.jpg",
+    "file": "File:Balaidos hoy.jpg"
+  },
+  "club:espanyol": {
+    "url": "/clubs/espanyol.jpg",
+    "alt": "에스파뇰 배너 사진: 홈 구장 RCDE 스타디움",
+    "credit": "RCD Espanyol de Barcelona, Stage Front Stadium.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stage_Front_Stadium.jpg",
+    "file": "File:Stage Front Stadium.jpg"
+  },
+  "club:getafe": {
+    "url": "/clubs/getafe.jpg",
+    "alt": "헤타페 배너 사진: 홈 구장 콜리세움 알폰소 페레스",
+    "credit": "Miguelazo84, Getafe0-0Lega2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Getafe0-0Lega2018.jpg",
+    "file": "File:Getafe0-0Lega2018.jpg"
+  },
+  "club:levante": {
+    "url": "/clubs/levante.jpg",
+    "alt": "레반테 배너 사진: 홈 구장 시우타트 데 발렌시아",
+    "credit": "Francesc Fort, Estadi Ciutat de València - nocturna.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadi_Ciutat_de_Val%C3%A8ncia_-_nocturna.jpg",
+    "file": "File:Estadi Ciutat de València - nocturna.jpg"
+  },
+  "club:oviedo": {
+    "url": "/clubs/oviedo.jpg",
+    "alt": "레알 오비에도 배너 사진: 홈 구장 카를로스 타르티에레",
+    "credit": "La Voz de Asturias, Carlos Tartiere.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Tartiere.jpg",
+    "file": "File:Carlos Tartiere.jpg"
+  },
+  "club:rayo": {
+    "url": "/clubs/rayo.jpg",
+    "alt": "라요 바예카노 배너 사진: 홈 구장 에스타디오 데 바예카스",
+    "credit": "K3T0, Estadio de Vallecas.jpg",
+    "license": "CC BY 2.5 es",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_de_Vallecas.jpg",
+    "file": "File:Estadio de Vallecas.jpg"
+  },
+  "club:betis": {
+    "url": "/clubs/betis.jpg",
+    "alt": "레알 베티스 배너 사진: 홈 구장 베니토 비야마린",
+    "credit": "Anual, Estadio Benito Villamarín 2018001.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_Benito_Villamar%C3%ADn_2018001.jpg",
+    "file": "File:Estadio Benito Villamarín 2018001.jpg"
+  },
+  "club:real-madrid": {
+    "url": "/clubs/real-madrid.jpg",
+    "alt": "레알 마드리드 배너 사진: 홈 구장 산티아고 베르나베우",
+    "credit": "Badefa, Estadio Santiago Bernabéu — Real Madrid Juvenil A - Santiago Wanderers Sub-20 (Intercontinental Sub-20 2026) — Récord de asistencia en un partido de juveniles.jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_%E2%80%94_Real_Madrid_Juvenil_A_-_Santiago_Wanderers_Sub-20_(Intercontinental_Sub-20_2026)_%E2%80%94_R%C3%A9cord_de_asistencia_en_un_partido_de_juveniles.jpg",
+    "file": "File:Estadio Santiago Bernabéu — Real Madrid Juvenil A - Santiago Wanderers Sub-20 (Intercontinental Sub-20 2026) — Récord de asistencia en un partido de juveniles.jpg"
+  },
+  "club:real-sociedad": {
+    "url": "/clubs/real-sociedad.jpg",
+    "alt": "레알 소시에다드 배너 사진: 홈 구장 레알레 아레나 (아노에타)",
+    "credit": "Bhgh543bgf, Anoeta estadioa 31, Donostia, Gipuzkoa, Euskal Herria.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anoeta_estadioa_31,_Donostia,_Gipuzkoa,_Euskal_Herria.jpg",
+    "file": "File:Anoeta estadioa 31, Donostia, Gipuzkoa, Euskal Herria.jpg"
+  },
+  "club:sevilla": {
+    "url": "/clubs/sevilla.jpg",
+    "alt": "세비야 배너 사진: 홈 구장 라몬 산체스 피스후안",
+    "credit": "Niels98, 2022-10-25 1 Estadio Ramón Sánchez Pizjuán (Sevilla FC).jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_(Sevilla_FC).jpg",
+    "file": "File:2022-10-25 1 Estadio Ramón Sánchez Pizjuán (Sevilla FC).jpg"
+  },
+  "club:villarreal": {
+    "url": "/clubs/villarreal.jpg",
+    "alt": "비야레알 배너 사진: 홈 구장 에스타디오 데 라 세라미카",
+    "credit": "Frank94Rock, ESTADIO3.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESTADIO3.jpg",
+    "file": "File:ESTADIO3.jpg"
+  },
+  "club:man-utd": {
+    "url": "/clubs/man-utd.jpg",
+    "alt": "맨체스터 유나이티드 배너 사진: 홈 구장 올드 트래퍼드",
+    "credit": "Arne Müseler from Salzburg, AT, 2023 07 31 arne mueseler 00060-Verbessert-RR (53106651455).jpg",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg",
+    "file": "File:2023 07 31 arne mueseler 00060-Verbessert-RR (53106651455).jpg"
+  },
+  "club:valencia": {
+    "url": "/clubs/valencia.jpg",
+    "alt": "발렌시아 배너 사진: 홈 구장 메스타야",
+    "credit": "Byxelized, Mestalla Stadium Valencia vs Villarreal 2026.7.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mestalla_Stadium_Valencia_vs_Villarreal_2026.7.jpg",
+    "file": "File:Mestalla Stadium Valencia vs Villarreal 2026.7.jpg"
+  }
+}
