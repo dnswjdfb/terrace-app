@@ -29,7 +29,10 @@ const manifest: Record<string, string> = existsSync(MANIFEST) ? JSON.parse(readF
 const only = process.argv.slice(2);
 mkdirSync(OUT_DIR, { recursive: true });
 
-const slugs = Object.keys(ARTICLES).filter((s) => (only.length ? only.includes(s) : !manifest[s]));
+// crests.json 은 git 에 있지만 이미지 파일은 없으므로(상표), 목록이 아니라 실제 파일이 있는지로 판단한다
+const slugs = Object.keys(ARTICLES).filter((s) =>
+  only.length ? only.includes(s) : !(manifest[s] && existsSync(`${OUT_DIR}${s}.png`)),
+);
 // 문서 제목은 한 번에 여러 개 물어볼 수 있다 (최대 50개)
 for (let i = 0; i < slugs.length; i += 20) {
   const batch = slugs.slice(i, i + 20);
