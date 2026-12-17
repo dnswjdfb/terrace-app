@@ -2,6 +2,7 @@
 
 프리미어리그·세리에 A·라리가 60개 클럽 유니폼 쇼핑몰 (비상업적 포트폴리오 프로젝트). 잡지형 디자인.
 설계와 API 목록은 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)에 있습니다.
+자주 겪은 문제와 해결 과정은 [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)에 정리했습니다.
 
 | 폴더 | 내용 | 주소 |
 |---|---|---|
