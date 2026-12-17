@@ -101,36 +101,36 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
         />
       ))}
 
-      <div className="mx-auto grid max-w-[1200px] items-center gap-6 px-4 py-8 md:px-8 lg:grid-cols-[1fr_380px] lg:gap-12 lg:py-10">
+      <div className="mx-auto grid max-w-[1200px] grid-cols-[1fr_42%] items-center gap-4 px-4 py-5 sm:grid-cols-[1fr_300px] sm:gap-8 sm:py-8 md:px-8 lg:grid-cols-[1fr_380px] lg:gap-12 lg:py-10">
         {/* 글: 슬라이드가 바뀔 때마다 다시 떠오른다 */}
-        <div key={index} className="order-2 lg:order-1" aria-live={running ? "off" : "polite"}>
-          <p className="hero-rise flex flex-wrap items-center gap-2 text-[12px] font-bold tracking-[0.16em] uppercase">
-            <span className={`rounded-full px-3 py-1 ${dark ? "bg-white text-ink" : "bg-ink text-white"}`}>{s.badge}</span>
-            <span className="opacity-70">{s.label}</span>
+        <div key={index} className="min-w-0" aria-live={running ? "off" : "polite"}>
+          <p className="hero-rise flex flex-wrap items-center gap-1.5 text-[10px] font-bold tracking-[0.12em] uppercase sm:gap-2 sm:text-[12px] sm:tracking-[0.16em]">
+            <span className={`rounded-full px-2.5 py-0.5 sm:px-3 sm:py-1 ${dark ? "bg-white text-ink" : "bg-ink text-white"}`}>{s.badge}</span>
+            <span className="hidden opacity-70 sm:inline">{s.label}</span>
           </p>
-          <div className="hero-rise mt-4 flex items-center gap-2.5" style={{ "--d": "60ms" } as React.CSSProperties}>
-            <Crest club={p.club} size={32} />
-            <span className="text-[15px] font-semibold">{p.club.name}</span>
+          <div className="hero-rise mt-3 flex items-center gap-2 sm:mt-4 sm:gap-2.5" style={{ "--d": "60ms" } as React.CSSProperties}>
+            <Crest club={p.club} size={24} />
+            <span className="truncate text-[13px] font-semibold sm:text-[15px]">{p.club.name}</span>
           </div>
-          <h1 className="hero-rise headline mt-2 text-[44px] sm:text-[60px] xl:text-[72px]" style={{ "--d": "110ms" } as React.CSSProperties}>
+          <h1 className="hero-rise headline mt-1.5 text-[30px] leading-[0.95] sm:mt-2 sm:text-[60px] sm:leading-none xl:text-[72px]" style={{ "--d": "110ms" } as React.CSSProperties}>
             26/27 {KIT_EN[p.kitType]} Jersey
           </h1>
-          <p className="hero-rise mt-3 max-w-md text-[15px] leading-relaxed opacity-80" style={{ "--d": "160ms" } as React.CSSProperties}>
+          <p className="hero-rise mt-3 hidden max-w-md text-[15px] leading-relaxed opacity-80 sm:block" style={{ "--d": "160ms" } as React.CSSProperties}>
             {p.club.nameKo}의 26/27 시즌 {kitLabel(p.kitType)} 유니폼.
             {s.player && ` ${s.player.printName} ${s.player.number} 마킹도 한 번에 담을 수 있어요.`}
           </p>
-          <p className="hero-rise mt-4 flex items-baseline gap-3" style={{ "--d": "200ms" } as React.CSSProperties}>
-            <span className="text-[22px] font-bold">{formatPrice(p.salePrice ?? p.price)}</span>
-            {p.salePrice && <span className="text-[15px] line-through opacity-60">{formatPrice(p.price)}</span>}
+          <p className="hero-rise mt-2 flex flex-wrap items-baseline gap-x-2 sm:mt-4 sm:gap-3" style={{ "--d": "200ms" } as React.CSSProperties}>
+            <span className="text-[17px] font-bold sm:text-[22px]">{formatPrice(p.salePrice ?? p.price)}</span>
+            {p.salePrice && <span className="text-[13px] line-through sm:text-[15px] opacity-60">{formatPrice(p.price)}</span>}
           </p>
-          <div className="hero-rise mt-5 flex flex-wrap gap-2.5" style={{ "--d": "240ms" } as React.CSSProperties}>
-            <Link href={`/products/${p.slug}`} className={`rounded-full px-6 py-2.5 text-[14px] font-semibold ${dark ? "bg-white text-ink hover:bg-white/85" : "bg-ink text-white hover:bg-ink/85"}`}>
+          <div className="hero-rise mt-3 flex flex-wrap gap-2.5 sm:mt-5" style={{ "--d": "240ms" } as React.CSSProperties}>
+            <Link href={`/products/${p.slug}`} className={`rounded-full px-4 py-2 text-[13px] font-semibold sm:px-6 sm:py-2.5 sm:text-[14px] ${dark ? "bg-white text-ink hover:bg-white/85" : "bg-ink text-white hover:bg-ink/85"}`}>
               자세히 보기
             </Link>
             {s.player && (
               <Link
                 href={`/products/${p.slug}?player=${s.player.number}`}
-                className={`rounded-full border px-6 py-2.5 text-[14px] font-semibold ${dark ? "border-white/80 hover:bg-white hover:text-ink" : "border-ink hover:bg-ink hover:text-white"}`}
+                className={`hidden rounded-full border px-6 py-2.5 text-[14px] font-semibold sm:inline-block ${dark ? "border-white/80 hover:bg-white hover:text-ink" : "border-ink hover:bg-ink hover:text-white"}`}
               >
                 {s.player.printName} {s.player.number} 마킹으로
               </Link>
@@ -141,7 +141,7 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
         {/* 사진: 모든 장을 겹쳐 두고 지금 장만 보이게 (넘길 때 겹쳐 사라짐) */}
         <Link
           href={`/products/${p.slug}`}
-          className="relative order-1 mx-auto block aspect-[4/5] w-full max-w-[300px] overflow-hidden rounded-2xl bg-surface shadow-[0_30px_70px_-25px_rgb(0_0_0/0.6)] ring-1 ring-black/5 sm:max-w-[340px] lg:order-2 lg:max-w-[380px]"
+          className="relative mx-auto block aspect-[4/5] w-full overflow-hidden rounded-xl bg-surface shadow-[0_20px_50px_-25px_rgb(0_0_0/0.6)] ring-1 ring-black/5 sm:rounded-2xl sm:shadow-[0_30px_70px_-25px_rgb(0_0_0/0.6)]"
           aria-label={`${p.club.nameKo} ${kitLabel(p.kitType)} 유니폼 보기`}
         >
           {slides.map((sl, i) => (
@@ -151,7 +151,7 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
               aria-hidden={i !== index}
             >
               {sl.product.image ? (
-                <Image src={sl.product.image.url} alt={sl.product.image.alt} fill priority={i === 0} sizes="380px" className="object-cover" />
+                <Image src={sl.product.image.url} alt={sl.product.image.alt} fill priority={i === 0} sizes="(min-width: 1024px) 380px, (min-width: 640px) 300px, 42vw" className="object-cover" />
               ) : (
                 <KitRenderer id={`hero-${i}`} kit={sl.product.kit} className="absolute inset-0 m-auto w-[78%]" />
               )}
@@ -160,9 +160,24 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
         </Link>
       </div>
 
+      {/* 휴대폰: 사진 대신 자리를 덜 차지하는 "1 / 6" 표시 (누르면 자동 넘김 멈춤·다시 시작) */}
+      {n > 1 && (
+        <button
+          type="button"
+          onClick={() => setStopped((v) => !v)}
+          aria-label={stopped ? "자동 넘김 다시 시작" : "자동 넘김 멈춤"}
+          className="absolute right-6 bottom-7 z-10 flex items-center gap-1.5 rounded-full bg-black/45 px-2.5 py-1 text-[11px] font-semibold text-white tabular-nums backdrop-blur-sm sm:hidden"
+        >
+          {index + 1} / {n}
+          <svg viewBox="0 0 24 24" className="h-2.5 w-2.5" fill="currentColor" aria-hidden="true">
+            <path d={stopped ? "M7 4l13 8-13 8z" : "M6 4h4v16H6zM14 4h4v16h-4z"} />
+          </svg>
+        </button>
+      )}
+
       {/* 넘기기: 화살표 + 진행 막대가 있는 점 + 일시정지 */}
       {n > 1 && (
-        <div className="mx-auto flex max-w-[1200px] items-center gap-3 px-4 pb-6 md:px-8">
+        <div className="mx-auto hidden max-w-[1200px] items-center gap-3 px-4 pb-6 sm:flex md:px-8">
           <button type="button" onClick={() => go(index - 1)} aria-label="이전 슬라이드" className={btn}>
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
               <path d="M15 5l-7 7 7 7" />

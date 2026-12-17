@@ -57,7 +57,7 @@ async function LeagueView({
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
         <div className="mx-auto flex min-h-[48vh] max-w-[1440px] flex-col justify-end px-4 pt-24 pb-10 md:min-h-[56vh] md:px-8">
           <p className="text-[15px] font-semibold">{league.nameKo} · 26/27</p>
-          <h1 className="headline mt-2 text-[64px] md:text-[120px]">{league.name}</h1>
+          <h1 className="headline mt-2 text-[44px] md:text-[120px]">{league.name}</h1>
           {league.photo && <PhotoCredit photo={league.photo} className="mt-6 text-white/55" />}
         </div>
       </section>
@@ -80,7 +80,7 @@ async function LeagueView({
       </section>
 
       <section className="mx-auto max-w-[1440px] px-4 py-10 md:px-8 md:py-14">
-        <h2 className="headline mb-6 text-[36px] md:text-[48px]">
+        <h2 className="headline mb-6 text-[28px] md:text-[48px]">
           {league.name} Jerseys <span className="text-muted">({products.length})</span>
         </h2>
         <ProductListing products={products} state={state} hrefFor={href} />

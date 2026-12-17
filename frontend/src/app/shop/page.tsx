@@ -54,7 +54,7 @@ async function Shop({ searchParams }: { searchParams: Promise<Record<string, str
 
   return (
     <>
-      <h1 className="headline text-[48px] md:text-[72px]">
+      <h1 className="headline text-[34px] md:text-[72px]">
         {last ? "Last Season" : retro ? "Retro Classics" : sale ? "Sale" : league ? league.name : "All Jerseys"} <span className="text-muted">({products.length})</span>
       </h1>
       <nav aria-label="리그" className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4 md:mx-0 md:px-0">

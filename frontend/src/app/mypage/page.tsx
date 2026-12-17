@@ -12,7 +12,7 @@ export const metadata: Metadata = { title: "마이페이지" };
 export default function MyPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-10 md:py-14">
-      <h1 className="headline text-[44px] md:text-[56px]">My Page</h1>
+      <h1 className="headline text-[34px] md:text-[56px]">My Page</h1>
       <Suspense fallback={<div className="mt-8 h-40 animate-pulse bg-surface" />}>
         <Profile />
       </Suspense>

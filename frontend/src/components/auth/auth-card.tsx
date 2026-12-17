@@ -13,7 +13,7 @@ export function AuthCard({
     <div className="mx-auto w-full max-w-md px-5 py-16">
       <div className="mb-8 text-center">
         <LogoMark className="mx-auto mb-5 h-7 w-7 text-ink" />
-        <h1 className="headline text-[44px] md:text-[56px]">{title}</h1>
+        <h1 className="headline text-[34px] md:text-[56px]">{title}</h1>
         <p className="mt-2 text-sm text-muted">{subtitle}</p>
       </div>
       <div className="border border-line bg-white p-6 sm:p-8">{children}</div>

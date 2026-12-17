@@ -26,13 +26,13 @@ export function DailyPicks({ pool }: { pool: ProductSummary[] }) {
     <div>
       <div className="flex items-end justify-between gap-4">
         <div>
-          <h2 className="headline text-[36px] md:text-[44px]">Today&apos;s Picks</h2>
-          <p className="mt-1 text-[14px] text-muted">들어올 때마다 바뀌는 오늘의 추천 유니폼</p>
+          <h2 className="headline text-[28px] md:text-[44px]">Today&apos;s Picks</h2>
+          <p className="mt-1 text-[13px] text-muted md:text-[14px]">들어올 때마다 바뀌는 오늘의 추천 유니폼</p>
         </div>
         <button
           type="button"
           onClick={shuffle}
-          className="group flex shrink-0 items-center gap-2 rounded-full border border-line px-5 py-2.5 text-[14px] font-semibold hover:border-ink"
+          className="group flex shrink-0 items-center gap-2 rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold hover:border-ink md:px-5 md:py-2.5 md:text-[14px]"
         >
           <svg
             viewBox="0 0 24 24"

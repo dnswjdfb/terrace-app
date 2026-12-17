@@ -4,6 +4,7 @@ import { Barlow, Barlow_Condensed, IBM_Plex_Sans_KR } from "next/font/google";
 import { ClubThemeSync } from "@/components/layout/club-theme-sync";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { BottomTabBar } from "@/components/layout/mobile-tabs";
 import { InlineScript } from "@/components/layout/inline-script";
 import { THEME_SCRIPT } from "@/lib/club-theme";
 import { clubThemeCss, getLeagues } from "@/lib/clubs";
@@ -48,6 +49,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <Header leagues={leagues} />
         <main className="flex-1">{children}</main>
         <Footer leagues={leagues} />
+        <Suspense>
+          <BottomTabBar />
+        </Suspense>
       </body>
     </html>
   );

@@ -14,15 +14,6 @@ function BagIcon() {
   );
 }
 
-function UserIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-      <circle cx="12" cy="8" r="4" />
-      <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" />
-    </svg>
-  );
-}
-
 export async function UserMenu() {
   const user = await getCurrentUser();
 
@@ -31,9 +22,6 @@ export async function UserMenu() {
       <div className="flex items-center gap-1">
         <Link href="/login" className="hidden px-3 text-[14px] font-semibold hover:text-muted sm:block">
           로그인
-        </Link>
-        <Link href="/login" aria-label="로그인" className={`${iconBtn} sm:hidden`}>
-          <UserIcon />
         </Link>
         <Link href="/cart" aria-label="장바구니" className={iconBtn}>
           <BagIcon />
@@ -50,9 +38,6 @@ export async function UserMenu() {
     <div className="flex items-center gap-1">
       <Link href="/mypage" className="hidden px-3 text-[14px] font-semibold hover:text-muted md:block">
         {user.name}님
-      </Link>
-      <Link href="/mypage" aria-label="마이페이지" className={`${iconBtn} md:hidden`}>
-        <UserIcon />
       </Link>
       <Link href="/cart" aria-label={`장바구니 ${count}개`} className={iconBtn}>
         <BagIcon />
