@@ -1,14 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useState, useTransition } from "react";
 import { clientApi, type ClientApiError } from "@/lib/api/client";
 import { Field, FormMessage, SubmitButton } from "./field";
 import { safeNext } from "./login-form";
 
 export function SignupForm() {
-  const router = useRouter();
   const next = safeNext(useSearchParams().get("next"));
   const [errors, setErrors] = useState<Record<string, string[] | undefined>>({});
   const [message, setMessage] = useState<string>();
@@ -22,8 +21,8 @@ export function SignupForm() {
     start(async () => {
       try {
         await clientApi("/auth/signup", { method: "POST", body: Object.fromEntries(form) });
-        router.replace(next);
-        router.refresh();
+        // 로그인 전에 기억해 둔 "로그인 화면으로 보내기" 결과를 쓰지 않도록 페이지를 새로 불러온다
+        window.location.replace(next);
       } catch (err) {
         const { errors, message } = err as ClientApiError;
         setErrors(errors ?? {});

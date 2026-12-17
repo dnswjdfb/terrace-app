@@ -15,9 +15,13 @@ const METHODS = [
   { value: "NAVERPAY", label: "네이버페이" },
 ] as const;
 
+/** 바로 구매 항목: 있으면 장바구니 대신 이 상품만 주문한다 */
+export type DirectItem = { variantId: string; quantity: number; printName: string | null; printNumber: number | null };
+
 type Preview = { coupon: { code: string; name: string }; discount: number; shippingFee: number; total: number };
 
-export function CheckoutForm({ cart, addresses }: { cart: Cart; addresses: Address[] }) {
+export function CheckoutForm({ cart, addresses, direct }: { cart: Cart; addresses: Address[]; direct?: DirectItem }) {
+  const items = direct ? [direct] : undefined;
   const router = useRouter();
   const saved = addresses.find((a) => a.isDefault) ?? addresses[0];
   const [couponInput, setCouponInput] = useState("");
@@ -32,7 +36,7 @@ export function CheckoutForm({ cart, addresses }: { cart: Cart; addresses: Addre
     setCouponError(null);
     start(async () => {
       try {
-        setPreview(await clientApi<Preview>("/orders/coupon-preview", { method: "POST", body: { code: couponInput } }));
+        setPreview(await clientApi<Preview>("/orders/coupon-preview", { method: "POST", body: { code: couponInput, items } }));
       } catch (e) {
         setPreview(null);
         const err = e as ClientApiError;
@@ -58,7 +62,7 @@ export function CheckoutForm({ cart, addresses }: { cart: Cart; addresses: Addre
         // 1) 주문 생성: 금액은 서버가 계산한다
         const order = await clientApi<{ orderNumber: string; totalAmount: number }>("/orders", {
           method: "POST",
-          body: { ...shipping, memo: String(form.get("memo") ?? "") || null, couponCode: preview?.coupon.code ?? null },
+          body: { ...shipping, memo: String(form.get("memo") ?? "") || null, couponCode: preview?.coupon.code ?? null, items },
         });
         // 2) 배송지 저장 (선택)
         if (form.get("saveAddress")) {
@@ -137,7 +141,9 @@ export function CheckoutForm({ cart, addresses }: { cart: Cart; addresses: Addre
         </section>
 
         <section>
-          <h2 className="text-lg font-bold">주문 상품 {cart.summary.count}개</h2>
+          <h2 className="text-lg font-bold">
+            {direct ? "바로 구매" : "주문 상품"} {cart.summary.count}개
+          </h2>
           <ul className="mt-4 divide-y divide-line border-y border-line text-[13px]">
             {cart.items.map((i) => (
               <li key={i.id} className="flex justify-between gap-4 py-3">
