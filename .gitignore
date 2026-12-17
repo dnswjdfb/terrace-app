@@ -59,3 +59,6 @@ backend/src/generated/
 
 # 예시 환경 변수 파일은 올린다 (실제 값 없음)
 !.env.example
+
+# 프로젝트 전용 MySQL 데이터 (npm run setup / npm run db:up)
+/.mysql/

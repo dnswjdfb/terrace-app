@@ -10,27 +10,34 @@
 
 ## 실행
 
+처음 한 번 (Node.js 20 이상, MySQL 8 설치 필요):
+
 ```bash
-npm run dev        # 프론트와 백엔드를 함께 실행
-npm run dev:api    # 백엔드만
+npm run setup
+```
+
+환경변수 파일 만들기, 패키지 설치, 프로젝트 전용 MySQL 준비, 테이블 생성, 초기 데이터, 클럽 엠블럼까지 한 번에 합니다. 여러 번 실행해도 안전합니다.
+
+그다음부터는:
+
+```bash
+npm run dev        # DB + 백엔드 + 프론트 함께 실행 → http://localhost:3000
+npm run dev:api    # DB + 백엔드만
 npm run dev:web    # 프론트만
+npm run db:down    # 전용 MySQL 끄기 (dev 를 멈춰도 DB 는 켜진 채로 남습니다)
 ```
 
 브라우저에서는 http://localhost:3000 만 열면 됩니다. 프론트가 `/api/*` 요청을 백엔드로 넘겨 줍니다.
 
-## 처음 설치할 때
+### 프로젝트 전용 MySQL
 
-1. MySQL 8.4를 설치하고 `terrace` DB와 계정을 만듭니다.
-2. 환경변수 파일을 만듭니다.
-   - `backend/.env.example` → `backend/.env` (DB 주소, 세션 비밀키)
-   - `frontend/.env.example` → `frontend/.env.local`
-3. 패키지를 설치하고 테이블과 초기 데이터를 만듭니다.
-   ```bash
-   npm run install:all
-   cd backend
-   npx prisma migrate deploy   # 테이블 생성
-   npm run db:seed             # 3개 리그, 60개 클럽, 180개 상품, 재고, 사진, 쿠폰
-   ```
+`scripts/mysql.mjs`가 컴퓨터에 설치된 MySQL 프로그램으로 **이 프로젝트만 쓰는 MySQL**을 `127.0.0.1:3307`에 띄웁니다.
+
+- 데이터는 `.mysql/` 폴더에 있고 git 에 올라가지 않습니다. 원래 쓰던 MySQL(3306)과 섞이지 않습니다.
+- `backend/.env`의 DB 비밀번호와 세션 키는 `npm run setup`이 무작위로 만듭니다.
+- MySQL 위치를 못 찾으면 `MYSQL_BIN`에 bin 폴더 경로를, 3307 포트가 이미 쓰이면 `TERRACE_DB_PORT`에 다른 포트를 지정하세요.
+- 처음부터 다시 하려면 `npm run db:down` 후 `.mysql/` 폴더와 `backend/.env`를 지우고 `npm run setup`.
+- 직접 설치한 MySQL 을 쓰고 싶으면 `backend/.env`의 `DATABASE_URL`을 그 주소로 바꾸면 됩니다. 그러면 setup 은 전용 MySQL 을 띄우지 않습니다.
 
 ## DB 작업 (backend 폴더에서)
 
