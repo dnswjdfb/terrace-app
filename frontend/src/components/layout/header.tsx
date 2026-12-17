@@ -4,6 +4,7 @@ import { Logo } from "@/components/brand/logo";
 import type { League } from "@/lib/api/types";
 import { LeagueNav, LeagueNavLive } from "./league-nav";
 import { MobileNav, MobileNavLive } from "./mobile-nav";
+import { CategoryTabs, CategoryTabsLive } from "./mobile-tabs";
 import { SearchButton } from "@/components/search/search-button";
 import { UserMenu, UserMenuSkeleton } from "./user-menu";
 
@@ -39,6 +40,10 @@ export function Header({ leagues }: { leagues: League[] }) {
             </Suspense>
           </div>
         </div>
+        {/* 휴대폰: 옆으로 넘기는 카테고리 탭 */}
+        <Suspense fallback={<CategoryTabs leagues={leagues} current={null} />}>
+          <CategoryTabsLive leagues={leagues} />
+        </Suspense>
       </header>
     </>
   );

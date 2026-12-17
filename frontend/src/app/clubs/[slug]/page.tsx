@@ -52,7 +52,7 @@ async function ClubView({ params }: { params: Promise<{ slug: string }> }) {
           </nav>
           <div className="hero-rise mt-3 flex items-center gap-4 md:gap-6" style={{ "--d": "90ms" } as React.CSSProperties}>
             {club.crest && <Crest club={club} size={72} className="drop-shadow-lg md:!h-28 md:!w-28" />}
-            <h1 className="headline text-[56px] md:text-[128px]">{club.name}</h1>
+            <h1 className="headline text-[44px] md:text-[128px]">{club.name}</h1>
           </div>
           <div className="hero-rise mt-5 flex flex-col gap-2 md:flex-row md:items-end md:justify-between" style={{ "--d": "180ms" } as React.CSSProperties}>
             <p className="text-[16px] font-medium">
@@ -75,7 +75,7 @@ async function ClubView({ params }: { params: Promise<{ slug: string }> }) {
       </section>
 
       <section id="kits" className="mx-auto max-w-[1440px] scroll-mt-20 px-4 py-12 md:px-8 md:py-16">
-        <h2 className="headline text-[36px] md:text-[48px]">
+        <h2 className="headline text-[28px] md:text-[48px]">
           26/27 Jerseys <span className="text-muted">({current.length})</span>
         </h2>
         <ul className="mt-6 grid grid-cols-2 gap-x-3 gap-y-10 md:grid-cols-3 md:gap-x-4">
@@ -89,7 +89,7 @@ async function ClubView({ params }: { params: Promise<{ slug: string }> }) {
         {lastSeason.length > 0 && (
           <div className="mt-16 border-t border-line pt-12">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="headline text-[36px] md:text-[48px]">
+              <h2 className="headline text-[28px] md:text-[48px]">
                 Last Season 25/26 <span className="text-muted">({lastSeason.length})</span>
               </h2>
               <p className="text-[14px] font-semibold text-danger">지난 시즌 유니폼 시즌 오프 할인</p>

@@ -16,16 +16,14 @@ const PRODUCT_BASE = {
 export default function CreditsPage() {
   return (
     <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-6 md:py-20">
-      <h1 className="headline text-[56px] md:text-[80px]">Photo Credits</h1>
+      <h1 className="headline text-[40px] md:text-[80px]">Photo Credits</h1>
       <div className="mt-6 space-y-3 text-[15px] leading-relaxed text-ink/80">
         <p>
           배너 사진은 모두 Wikimedia Commons의 자유 라이선스(CC0, 퍼블릭 도메인, CC BY, CC BY-SA) 사진입니다. 클럽
           배너는 각 클럽의 홈 구장 사진입니다.
         </p>
         <p>
-          클럽 엠블럼과 직접 넣은 실제 상품 사진은 각 권리자의 것이며, 이 사이트는 배포하지 않는 로컬 개인 실행에서만
-          표시합니다 (저장소에는 포함하지 않음). 실제 사진이 없는 상품은 아래 흰 티셔츠 사진에 색과 무늬를 입힌 합성
-          사진을 씁니다.
+          실제 사진이 없는 상품은 아래 흰 티셔츠 사진에 색과 무늬를 입힌 합성 사진을 씁니다.
         </p>
       </div>
 

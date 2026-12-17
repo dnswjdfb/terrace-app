@@ -4,15 +4,20 @@ import { requireUser } from "../../auth/middleware";
 import { prisma } from "../../db/prisma";
 import { HttpError, parse } from "../../lib/http";
 import { AddressSchema } from "../addresses/routes";
-import { getCart } from "../cart/service";
+import { ItemSchema } from "../cart/routes";
+import { getCart, quoteItems } from "../cart/service";
 import { calcCouponDiscount, cancelOrder, createOrderFromCart, payOrder } from "./service";
 import { shippingFee } from "../../config/pricing";
 
 export const orderRoutes = Router();
 
+/** 바로 구매할 항목. 없으면 장바구니 전체를 주문한다 */
+const DirectItems = z.array(ItemSchema).min(1).max(10).optional();
+
 const CreateSchema = AddressSchema.omit({ label: true }).extend({
   memo: z.string().trim().max(200).optional().nullable(),
   couponCode: z.string().trim().max(30).optional().nullable(),
+  items: DirectItems,
 });
 
 const PaySchema = z.object({
@@ -25,8 +30,8 @@ const orderInclude = { items: true, payment: true, coupon: { select: { code: tru
 /** POST /api/orders/coupon-preview  쿠폰을 적용했을 때 금액 미리보기 */
 orderRoutes.post("/coupon-preview", async (req, res) => {
   const user = requireUser(req);
-  const { code } = parse(z.object({ code: z.string().trim().min(1).max(30) }), req.body);
-  const cart = await getCart(user.id);
+  const { code, items } = parse(z.object({ code: z.string().trim().min(1).max(30), items: DirectItems }), req.body);
+  const cart = items ? await quoteItems(items) : await getCart(user.id);
   const { coupon, discount } = await prisma.$transaction((tx) =>
     calcCouponDiscount(tx, user.id, code, cart.summary.itemsTotal),
   );
@@ -40,11 +45,18 @@ orderRoutes.post("/coupon-preview", async (req, res) => {
   });
 });
 
-/** POST /api/orders  장바구니로 주문 생성 (결제 전) */
+/** POST /api/orders/quote  바로 구매: 장바구니에 담지 않은 항목의 금액 계산 (결제 화면용) */
+orderRoutes.post("/quote", async (req, res) => {
+  requireUser(req);
+  const { items } = parse(z.object({ items: z.array(ItemSchema).min(1).max(10) }), req.body);
+  res.json(await quoteItems(items));
+});
+
+/** POST /api/orders  주문 생성 (결제 전). items가 있으면 바로 구매, 없으면 장바구니 전체 */
 orderRoutes.post("/", async (req, res) => {
   const user = requireUser(req);
-  const { couponCode, ...shipping } = parse(CreateSchema, req.body);
-  const order = await createOrderFromCart(user.id, shipping, couponCode);
+  const { couponCode, items, ...shipping } = parse(CreateSchema, req.body);
+  const order = await createOrderFromCart(user.id, shipping, couponCode, items);
   res.status(201).json({ orderNumber: order.orderNumber, totalAmount: order.totalAmount });
 });
 

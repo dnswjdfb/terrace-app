@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "장바구니" };
 export default function CartPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-10 md:py-14">
-      <h1 className="headline text-[44px] md:text-[56px]">Cart</h1>
+      <h1 className="headline text-[34px] md:text-[56px]">Cart</h1>
       <div className="mt-8">
         <Suspense fallback={<div className="h-64 animate-pulse bg-surface" />}>
           <CartLoader />

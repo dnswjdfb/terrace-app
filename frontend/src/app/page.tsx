@@ -194,7 +194,7 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 function Section({ children }: { children: React.ReactNode }) {
-  return <section className="mx-auto max-w-[1440px] px-4 pt-16 md:px-8 md:pt-24">{children}</section>;
+  return <section className="mx-auto max-w-[1440px] px-4 pt-10 md:px-8 md:pt-24">{children}</section>;
 }
 
 /** 종류별 바로가기: 홈 / 어웨이 / 서드 / 세일 */
@@ -322,12 +322,12 @@ function LeagueTiles({ leagues }: { leagues: League[] }) {
 function Spotlight({ products }: { products: ProductSummary[] }) {
   const club = products[0].club;
   return (
-    <section className="mt-16 md:mt-24" style={{ backgroundColor: `${club.brand}12` }}>
+    <section className="mt-10 md:mt-24" style={{ backgroundColor: `${club.brand}12` }}>
       <div className="mx-auto grid max-w-[1440px] gap-8 px-4 py-14 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:items-center md:gap-12 md:px-8 md:py-20">
         <div>
           <Crest club={club} size={64} />
           <p className="kicker mt-6 text-muted">{SPOTLIGHT.kicker}</p>
-          <h2 className="headline mt-2 text-[56px] md:text-[80px]">{SPOTLIGHT.title}</h2>
+          <h2 className="headline mt-2 text-[44px] md:text-[80px]">{SPOTLIGHT.title}</h2>
           <p className="mt-4 max-w-md text-[15px] leading-relaxed text-ink/80">{SPOTLIGHT.text}</p>
           <Link
             href={`/clubs/${club.slug}`}
@@ -351,11 +351,11 @@ function Spotlight({ products }: { products: ProductSummary[] }) {
 /** 회원 혜택 띠 */
 function MemberBand() {
   return (
-    <section className="mx-auto max-w-[1440px] px-4 pt-16 md:px-8 md:pt-24">
+    <section className="mx-auto max-w-[1440px] px-4 pt-10 md:px-8 md:pt-24">
       <div className="flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink px-6 py-10 text-chalk md:flex-row md:items-center md:px-12 md:py-12">
         <div>
           <p className="kicker text-chalk/60">Members</p>
-          <p className="headline mt-2 text-[40px] md:text-[56px]">첫 주문 10% 할인</p>
+          <p className="headline mt-2 text-[32px] md:text-[56px]">첫 주문 10% 할인</p>
           <p className="mt-2 text-[15px] text-chalk/75">
             가입하고 쿠폰 코드 <span className="font-semibold text-chalk">WELCOME10</span> 을 쓰세요. 5만 원 이상 주문 시, 최대 2만 원.
           </p>

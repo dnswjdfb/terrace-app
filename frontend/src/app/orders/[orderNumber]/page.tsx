@@ -50,7 +50,7 @@ async function OrderView({
         </div>
       ) : (
         <div className="mb-8">
-          <h1 className="headline text-[44px] md:text-[56px]">Order</h1>
+          <h1 className="headline text-[34px] md:text-[56px]">Order</h1>
           <p className="mt-2 text-sm text-muted">
             주문번호 {order.orderNumber} · {formatDate(order.createdAt)}
           </p>

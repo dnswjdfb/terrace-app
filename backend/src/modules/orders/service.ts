@@ -4,6 +4,7 @@ import { prisma } from "../../db/prisma";
 import type { Coupon, Prisma } from "../../generated/prisma/client";
 import { HttpError } from "../../lib/http";
 import { basePrice } from "../products/dto";
+import type { ItemInput } from "../cart/service";
 
 type Tx = Prisma.TransactionClient;
 
@@ -52,15 +53,29 @@ type Shipping = {
 };
 
 /**
- * 장바구니로 주문을 만든다 (결제 전, PENDING).
+ * 장바구니(또는 바로 구매 항목)로 주문을 만든다 (결제 전, PENDING).
  * 금액은 모두 DB 가격으로 다시 계산하고, 재고는 결제 승인 때 차감한다.
  */
-export async function createOrderFromCart(userId: string, shipping: Shipping, couponCode?: string | null) {
+export async function createOrderFromCart(
+  userId: string,
+  shipping: Shipping,
+  couponCode?: string | null,
+  direct?: ItemInput[],
+) {
   return prisma.$transaction(async (tx) => {
-    const cart = await tx.cartItem.findMany({
-      where: { userId },
-      include: { variant: { include: { product: { include: { club: true } } } } },
-    });
+    const variantInclude = { product: { include: { club: true } } } as const;
+    const cart = direct
+      ? await (async () => {
+          // 트랜잭션 안에서는 쿼리를 하나씩 실행한다
+          const rows = [];
+          for (const d of direct) {
+            const variant = await tx.productVariant.findUnique({ where: { id: d.variantId }, include: variantInclude });
+            if (!variant) throw new HttpError(404, "상품을 찾을 수 없어요.");
+            rows.push({ variant, quantity: d.quantity, printName: d.printName ?? null, printNumber: d.printNumber ?? null });
+          }
+          return rows;
+        })()
+      : await tx.cartItem.findMany({ where: { userId }, include: { variant: { include: variantInclude } } });
     if (cart.length === 0) throw new HttpError(400, "장바구니가 비어 있어요.");
 
     const items = cart.map((row) => {

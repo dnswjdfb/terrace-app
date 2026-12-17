@@ -16,7 +16,8 @@ const PrintName = z
   .regex(/^[A-Z .'-]{1,12}$/, { error: "영문 12자 이내로 입력해 주세요." });
 const PrintNumber = z.int({ error: "등번호는 숫자로 입력해 주세요." }).min(1).max(99, { error: "등번호는 1~99예요." });
 
-const AddSchema = z.object({
+/** 장바구니 담기·바로 구매에서 같이 쓰는 항목 입력 */
+export const ItemSchema = z.object({
   variantId: z.string().min(1),
   quantity: z.int().min(1).max(MAX_QUANTITY).default(1),
   printName: PrintName.optional().nullable().or(z.literal("").transform(() => null)),
@@ -33,7 +34,7 @@ cartRoutes.get("/", async (req, res) => {
 /** POST /api/cart/items  같은 옵션·같은 마킹이면 수량만 더한다 */
 cartRoutes.post("/items", async (req, res) => {
   const user = requireUser(req);
-  const { variantId, quantity, printName = null, printNumber = null } = parse(AddSchema, req.body);
+  const { variantId, quantity, printName = null, printNumber = null } = parse(ItemSchema, req.body);
 
   const variant = await prisma.productVariant.findUnique({ where: { id: variantId }, include: { product: true } });
   if (!variant || variant.product.status !== "ACTIVE") throw new HttpError(404, "상품을 찾을 수 없어요.");

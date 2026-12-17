@@ -17,15 +17,23 @@ export class ApiError extends Error {
 type Options = {
   /** 로그인 쿠키를 함께 보낸다 (요청 시점 렌더링이 됨) */
   auth?: boolean;
+  method?: "GET" | "POST";
+  body?: unknown;
 };
 
-export async function serverApi<T>(path: string, { auth = false }: Options = {}): Promise<T> {
+export async function serverApi<T>(path: string, { auth = false, method = "GET", body }: Options = {}): Promise<T> {
   const headers = new Headers();
+  if (body !== undefined) headers.set("content-type", "application/json");
   if (auth) {
     const cookie = (await cookies()).toString();
     if (cookie) headers.set("cookie", cookie);
   }
-  const res = await fetch(`${BACKEND_URL}/api${path}`, { headers, cache: "no-store" });
+  const res = await fetch(`${BACKEND_URL}/api${path}`, {
+    method,
+    headers,
+    body: body === undefined ? undefined : JSON.stringify(body),
+    cache: "no-store",
+  });
   if (!res.ok) {
     const body = (await res.json().catch(() => null)) as ApiErrorBody | null;
     throw new ApiError(res.status, body?.message ?? `API 오류 (${res.status})`);

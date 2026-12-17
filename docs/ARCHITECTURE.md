@@ -35,7 +35,7 @@
 - **클럽 배너 사진**: 60개 클럽 모두 홈 구장 사진. 영어 위키백과 구장 문서의 대표 사진(자유 라이선스만)을 먼저 쓰고, 없거나 흐릿하면 Commons 검색 결과에서 고른다. 선명도(라플라시안 분산 150 미만)로 흐린 사진을 자동으로 거른다. 모두 Wikimedia Commons 공식 API로 받는다 (`backend/scripts/fetch-club-photos.ts`). CC0·퍼블릭 도메인·CC BY·CC BY-SA만 허용한다.
 - 모든 사진의 작가·라이선스·원본 주소를 DB에 저장하고, 배너 아래와 `/credits` 페이지에 표시한다 (CC 라이선스 조건).
 - 마킹 미리보기는 SVG 유니폼 렌더러로 그린다 (아래 4-1).
-- 푸터에 "비상업적 포트폴리오 프로젝트이며, 각 리그·클럽과 무관함"이라고 명시한다.
+- 푸터는 한 줄로 짧게: 로고, 리그·전체 상품·사진 출처 링크, 저작권 표시.
 
 ---
 
@@ -80,7 +80,7 @@
 | 장바구니 | `GET /cart`, `POST /cart/items`, `PATCH /cart/items/:id`, `DELETE /cart/items/:id`, `DELETE /cart` |
 | 찜 | `GET /wishlist`, `PUT /wishlist/:productId`, `DELETE /wishlist/:productId` |
 | 배송지 | `GET /addresses`, `POST /addresses`, `PUT /addresses/:id/default`, `DELETE /addresses/:id` |
-| 주문·결제 | `POST /orders/coupon-preview`, `POST /orders`, `POST /orders/:no/pay`, `POST /orders/:no/cancel`, `GET /orders`, `GET /orders/:no` |
+| 주문·결제 | `POST /orders/coupon-preview`, `POST /orders/quote` (바로 구매 금액 계산), `POST /orders` (`items`가 있으면 바로 구매), `POST /orders/:no/pay`, `POST /orders/:no/cancel`, `GET /orders`, `GET /orders/:no` |
 | 관리자 | `GET /admin/orders`, `PATCH /admin/orders/:no`, `PATCH /admin/variants/:id`, `PATCH /admin/products/:slug` |
 
 에러 응답은 항상 `{ message, errors? }` 모양이고, `errors`는 입력 필드별 메시지다.

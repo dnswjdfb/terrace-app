@@ -36,6 +36,28 @@ export function PurchasePanel({ product: p, initialPlayer }: { product: ProductD
   const total = (unitPrice + printTotal) * quantity;
   const authenticExtra = (p.variants.find((v) => v.edition === "AUTHENTIC")?.price ?? 0) - (p.variants.find((v) => v.edition === "REPLICA")?.price ?? 0);
 
+  /** 바로 구매: 장바구니에 담지 않고 이 상품만 결제 화면으로 */
+  function buyNow() {
+    if (!variant) {
+      setMessage({ type: "error", text: "사이즈를 선택해 주세요." });
+      return;
+    }
+    const name = printName.trim().toUpperCase();
+    if (name && !/^[A-Z .'-]{1,12}$/.test(name)) {
+      setMessage({ type: "error", text: "마킹 이름은 영문 12자 이내로 입력해 주세요." });
+      return;
+    }
+    if (numberValue != null && !(Number.isInteger(numberValue) && numberValue >= 1 && numberValue <= 99)) {
+      setMessage({ type: "error", text: "등번호는 1~99예요." });
+      return;
+    }
+    const q = new URLSearchParams({ buy: variant.id, qty: String(quantity) });
+    if (name) q.set("name", name);
+    if (numberValue != null) q.set("number", String(numberValue));
+    setMessage(null);
+    start(() => router.push(`/checkout?${q}`));
+  }
+
   function addToCart() {
     if (!variant) {
       setMessage({ type: "error", text: "사이즈를 선택해 주세요." });
@@ -103,7 +125,7 @@ export function PurchasePanel({ product: p, initialPlayer }: { product: ProductD
             <Crest club={p.club} size={22} />
             {p.club.name}
           </p>
-          <h1 className="headline mt-3 text-[40px] md:text-[52px]">
+          <h1 className="headline mt-3 text-[30px] md:text-[52px]">
             {p.club.name} {p.season} {KIT_EN[p.kitType]} Jersey
           </h1>
           <p className="mt-2 text-[15px] text-muted">
@@ -218,25 +240,37 @@ export function PurchasePanel({ product: p, initialPlayer }: { product: ProductD
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={addToCart}
-          disabled={pending}
-          className="theme-fade w-full rounded-full bg-club py-[18px] text-[16px] font-semibold text-club-fg transition hover:opacity-85 disabled:opacity-50"
-        >
-          {pending ? "담는 중…" : "장바구니 담기"}
-        </button>
-
-        {message && (
-          <p role="status" className={`text-[13px] ${message.type === "ok" ? "text-pitch" : "text-danger"}`}>
-            {message.text}{" "}
-            {message.type === "ok" && (
-              <Link href="/cart" className="font-semibold text-ink underline underline-offset-4">
-                장바구니 보기
-              </Link>
-            )}
-          </p>
-        )}
+        {/* 휴대폰: 화면 아래에 고정된 구매 바 / 넓은 화면: 제자리 */}
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-chalk px-4 pt-3 pb-[calc(12px+env(safe-area-inset-bottom))] shadow-[0_-8px_24px_-12px_rgb(0_0_0/0.15)] md:static md:border-0 md:p-0 md:shadow-none">
+          {message && (
+            <p role="status" className={`mb-2 text-[13px] md:mb-3 ${message.type === "ok" ? "text-pitch" : "text-danger"}`}>
+              {message.text}{" "}
+              {message.type === "ok" && (
+                <Link href="/cart" className="font-semibold text-ink underline underline-offset-4">
+                  장바구니 보기
+                </Link>
+              )}
+            </p>
+          )}
+          <div className="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              onClick={addToCart}
+              disabled={pending}
+              className="w-full rounded-full border border-ink bg-chalk py-[13px] text-[15px] font-semibold text-ink transition hover:bg-surface disabled:opacity-50 md:py-[17px] md:text-[16px]"
+            >
+              장바구니 담기
+            </button>
+            <button
+              type="button"
+              onClick={buyNow}
+              disabled={pending}
+              className="theme-fade w-full rounded-full bg-club py-[14px] text-[15px] font-semibold text-club-fg transition hover:opacity-85 disabled:opacity-50 md:py-[18px] md:text-[16px]"
+            >
+              {pending ? "처리 중…" : "바로 구매"}
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   );

@@ -23,7 +23,25 @@ async function Results({ searchParams }: { searchParams: PageProps<"/search">["s
   const raw = (await searchParams).q;
   const q = (Array.isArray(raw) ? raw[0] : raw)?.trim() ?? "";
   if (!q) {
-    return <h1 className="headline text-[48px]">검색어를 입력해 주세요</h1>;
+    // 하단 탭바의 "검색"으로 들어온 경우: 바로 칠 수 있는 검색창
+    return (
+      <form action="/search" role="search" className="max-w-xl">
+        <h1 className="headline text-[36px] md:text-[48px]">Search</h1>
+        <div className="mt-4 flex items-center gap-2 border-b-2 border-ink pb-2">
+          <input
+            name="q"
+            type="search"
+            autoFocus
+            aria-label="검색어"
+            placeholder="클럽, 선수 이름, 시즌 (예: 아스널 홈, MBAPPE)"
+            className="min-w-0 flex-1 bg-transparent py-1 text-[17px] outline-none placeholder:text-[15px] placeholder:text-muted"
+          />
+          <button type="submit" className="rounded-full bg-ink px-4 py-2 text-[13px] font-semibold text-chalk">
+            검색
+          </button>
+        </div>
+      </form>
+    );
   }
   let r: SearchResult;
   try {
@@ -34,7 +52,7 @@ async function Results({ searchParams }: { searchParams: PageProps<"/search">["s
   return (
     <>
       <p className="text-[14px] text-muted">검색 결과</p>
-      <h1 className="headline mt-1 text-[48px] md:text-[64px]">&ldquo;{q}&rdquo;</h1>
+      <h1 className="headline mt-1 text-[36px] md:text-[64px]">&ldquo;{q}&rdquo;</h1>
 
       {r.players.length > 0 && (
         <section className="mt-10">
